@@ -1,4 +1,4 @@
-public class Estudiantes {
+public class Estudiante {
     // Atributos
     String mstricula = "25-MIST-1-013";
     String nombre = "Daniel B.";
@@ -6,7 +6,14 @@ public class Estudiantes {
     Byte edad = 19;
 
     // Funcionaidades
-    public static void main(String[] args) {
+    public void Saludar(){
+        System.out.println("Hola, " + this.nombre + " " + this.Apellido);
+    }
 
+    public int sumarNumeros(int numero1, int numero2){
+        int resultado = 0;
+        resultado = numero1 + numero2;
+
+        return resultado;
     }
 }
