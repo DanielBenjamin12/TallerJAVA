@@ -1,7 +1,7 @@
 public class Video2_Tallerjava {
-    public static void main2(String[] args) {
+    public static void main(String[] args) {
         // Como imprimi por consola en java
-        System.out.printLn("Hola Mundo JAVA");
+        System.out.println("Hola Mundo JAVA");
 
         // Diferencias entre el metodo print y printLn
         System.out.print("Hola Mundo JAVA");
